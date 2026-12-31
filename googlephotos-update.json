@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 2.0.0.mpp)",
-  "versionCode": 16,
-  "zipUrl": "https://github.com/aaxyat/rvm/releases/download/16/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
+  "version": "v8.2.1.1030128190 (patches 2.0.1.mpp)",
+  "versionCode": 17,
+  "zipUrl": "https://github.com/aaxyat/rvm/releases/download/17/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
   "changelog": "https://raw.githubusercontent.com/aaxyat/rvm/update/build.md"
 }
